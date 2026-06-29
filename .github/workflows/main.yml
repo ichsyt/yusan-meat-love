@@ -1,0 +1,16 @@
+yusan-meat-love/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── images/
+│   ├── logo.png
+│   ├── produk1.jpg
+│   ├── produk2.jpg
+│   ├── produk3.jpg
+│   ├── produk4.jpg
+│   ├── produk5.jpg
+│   └── banner.jpg
+│
+└── README.md
